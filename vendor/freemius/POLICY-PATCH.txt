@@ -1,0 +1,6 @@
+Alharthiweb 3D Product Viewer
+Pinned Freemius WordPress SDK 2.13.4, GPL-3.0-only.
+Upstream: https://github.com/Freemius/wordpress-sdk/tree/2.13.4
+Reuses the existing factory five per-product policy hooks from the reviewed Barcode SDK; only the policy message text domain changes.
+Free disables executable provider updates/install before SDK initialization. It retains every updater callback. Native plugin installation is user driven.
+Unused assets/js/pricing/ is excluded; SDK pricing is disabled. Human-readable SDK PHP and runtime licenses are retained.

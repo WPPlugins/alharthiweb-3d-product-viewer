@@ -1,0 +1,12 @@
+model-viewer 4.4.0 — unmodified upstream runtime
+================================================
+Source: https://github.com/google/model-viewer/tree/adc877c66f97e1498d8b19a8850976aee3d0197f
+Component: packages/model-viewer
+Published package: https://registry.npmjs.org/@google/model-viewer/-/model-viewer-4.4.0.tgz
+Runtime file: package/dist/model-viewer.min.js (copied byte-for-byte)
+SHA256: 18b2e711035aa4705ee281530a55dc2338ff05eed3d70ae16d54105282a75ed5
+License: Apache-2.0, LICENSE-model-viewer.txt. Bundled upstream dependency notices remain in the runtime; companion license texts cover Three.js (MIT), Lit (BSD-3-Clause) and gainmap-js (MIT).
+
+Build instructions: use the source repository at the exact commit above, install its pinned lockfile dependencies with npm ci, then run npm run build from packages/model-viewer. Its package.json contains build:tsc and build:rollup scripts; the official monorepo README documents setup. The published npm archive also includes TypeScript source, readable distribution files and source maps. No placeholder source or rewritten vendor runtime is supplied here.
+
+This plugin loads this local runtime only after a visitor requests a 3D preview. It does not enable AR, compressed decoder downloads, remote environments or external textures. Managed uploads reject unsupported extensions and external resources.

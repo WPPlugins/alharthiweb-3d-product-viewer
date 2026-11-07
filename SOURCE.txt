@@ -1,0 +1,16 @@
+Alharthiweb 3D Product Viewer - source and build notes
+
+First-party PHP, JavaScript and CSS in this archive are the maintained runtime
+sources. assets/admin.js is not generated/minified: edit it directly. There is
+no compilation, transpilation or npm installation needed to modify these files.
+assets/viewer.js is the shared on-demand engine wrapper. No encrypted code.
+The separate paid distribution adds pro/; that implementation is not in Free.
+Packaging does not minify or transform first-party JavaScript. No development
+scripts are needed at runtime or bundled in the WordPress.org ZIP.
+
+Google model-viewer is the only compiled engine. Its pinned public source,
+upstream build commands and dependency licensing are in assets/vendor/SOURCE.txt
+and the adjacent license notices. Sample geometry/poster licenses are in
+assets/demo/LICENSE-demo.txt. First-party license: GPL-3.0-or-later; the commercial
+SDK distribution combines it under GPL-3.0-only with Freemius. SDK source and
+local policy adaptations are documented separately when the SDK is included.

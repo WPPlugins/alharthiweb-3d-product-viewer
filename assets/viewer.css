@@ -1,0 +1,162 @@
+.alh3d-viewer {
+    box-sizing: border-box;
+    max-width: 100%;
+    margin: 0 0 1.2rem;
+    color: #172f38;
+    font-family: inherit;
+}
+.alh3d-viewer * {
+    box-sizing: border-box;
+}
+.alh3d-stage {
+    position: relative;
+    background: var(--alh3d-background, #edf3f1);
+    height: var(--alh3d-height, 440px);
+    min-height: 240px;
+    max-height: 75vh;
+    border: 1px solid #d8e3e1;
+    border-radius: 14px;
+    overflow: hidden;
+}
+.alh3d-poster {
+    display: block !important;
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: contain;
+    margin: 0 !important;
+    border: 0 !important;
+    opacity: 1 !important;
+}
+.alh3d-poster[hidden] {
+    display: none !important;
+}
+.alh3d-mount {
+    position: absolute;
+    inset: 0;
+}
+.alh3d-mount model-viewer {
+    display: block;
+    width: 100%;
+    height: 100%;
+    touch-action: pan-y;
+    --progress-bar-color: #13806e;
+    --poster-color: transparent;
+}
+.alh3d-viewer button {
+    font-family: inherit;
+    font-size: 14px;
+    font-weight: 600;
+    line-height: 1.4;
+    cursor: pointer;
+    border: 1px solid #c3d5cf;
+    border-radius: 8px;
+    padding: 10px 14px;
+    min-height: 42px;
+    background: white;
+    color: #163c33;
+    box-shadow: 0 2px 8px #163c3312;
+}
+.alh3d-open {
+    position: absolute;
+    inset-inline-start: 50%;
+    bottom: 24px;
+    transform: translateX(-50%);
+    background: #146b58 !important;
+    color: white !important;
+    white-space: nowrap;
+    z-index: 2;
+}
+[dir='rtl'] .alh3d-open {
+    transform: translateX(50%);
+}
+.alh3d-viewer button:hover {
+    filter: brightness(0.95);
+}
+.alh3d-viewer button:focus-visible {
+    outline: 3px solid #e5a12b;
+    outline-offset: 3px;
+}
+.alh3d-viewer button:disabled {
+    opacity: 0.7;
+    cursor: wait;
+}
+.alh3d-controls {
+    position: absolute;
+    bottom: 12px;
+    inset-inline: 12px;
+    display: flex;
+    justify-content: center;
+    gap: 6px;
+    flex-wrap: wrap;
+    z-index: 2;
+    pointer-events: none;
+}
+.alh3d-controls button {
+    pointer-events: auto;
+    padding: 8px 10px;
+    font-size: 12px;
+}
+.alh3d-controls[hidden],
+.alh3d-open[hidden] {
+    display: none !important;
+}
+.alh3d-status {
+    font-size: 12px;
+    line-height: 1.6;
+    margin: 8px 2px !important;
+    min-height: 20px;
+    color: #4d6760;
+}
+.alh3d-viewer.is-loading .alh3d-open:before {
+    content: '';
+    display: inline-block;
+    width: 12px;
+    height: 12px;
+    border: 2px solid #fff5;
+    border-top-color: white;
+    border-radius: 50%;
+    margin-inline-end: 7px;
+    animation: alh3d-spin 0.8s linear infinite;
+}
+.alh3d-message {
+    padding: 12px;
+    border: 1px solid #d8e3e1;
+    border-radius: 8px;
+}
+@keyframes alh3d-spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+@media (max-width: 600px) {
+    .alh3d-stage {
+        height: min(var(--alh3d-height, 440px), 480px);
+    }
+    .alh3d-controls {
+        gap: 4px;
+        inset-inline: 6px;
+    }
+    .alh3d-controls button {
+        padding: 8px;
+    }
+    .alh3d-status {
+        font-size: 12px;
+    }
+}
+@media (prefers-reduced-motion: reduce) {
+    .alh3d-viewer.is-loading .alh3d-open:before {
+        animation: none;
+    }
+}
+
+.alh3d-cover-fallback {
+    position: absolute;
+    inset: 20% 10% auto;
+    text-align: center;
+    color: #405661;
+    font: 16px/1.6 system-ui;
+    max-width: 100%;
+}
+.alh3d-cover-fallback[hidden] {
+    display: none;
+}

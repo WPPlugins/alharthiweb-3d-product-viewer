@@ -1,0 +1,7 @@
+Studio Camera 1.0 and legacy Studio Chair 1.0
+Original procedural geometry created for Alharthiweb, 2026.
+CC0 1.0 Universal: https://creativecommons.org/publicdomain/zero/1.0/
+To the extent copyright applies, these original demonstration models and their rendered posters are dedicated to the public domain under CC0. No third-party models, trademarks or customer data are included.
+These are demonstration objects, not real store products.
+Camera source: private reproducible factory tool camera-demo.py. The GLB embeds all geometry and materials; no external requests or textures.
+The old chair remains for existing saved sample records.
