@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<rect width="256" height="256" fill="#FFFFFF"/>
+<rect x="0" y="0" width="256" height="256" rx="38" fill="#E8EFFA"/>
+<rect x="12" y="12" width="232" height="232" rx="26" fill="#FFFFFF"/>
+<rect x="24" y="22" width="208" height="212" rx="14" fill="#EEF7FD"/>
+<rect x="24" y="22" width="208" height="37" rx="9" fill="#238DCC"/>
+<polygon points="35,40 55,32 51,50 44,44 40,48 41,41" fill="#FFFFFF"/>
+<polyline points="41,41 51,35" fill="none" stroke="#91D2F5" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="66" y="31" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="start" dominant-baseline="hanging">Telegram</text>
+<rect x="34" y="70" width="188" height="141" rx="11" fill="#FFFFFF" stroke="#C3DDEB" stroke-width="1.4"/>
+<polygon points="34,194 26,211 46,208" fill="#FFFFFF"/>
+<text x="46" y="82" font-family="Segoe UI,Arial,sans-serif" font-size="19" font-weight="700" fill="#142D50" text-anchor="start" dominant-baseline="hanging">New order</text>
+<circle cx="205" cy="91" r="5" fill="#2860ED"/>
+<text x="46" y="111" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="400" fill="#586D87" text-anchor="start" dominant-baseline="hanging">Order #27</text>
+<polyline points="46,132 210,132" fill="none" stroke="#DCE8F1" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="46" y="142" font-family="Segoe UI,Arial,sans-serif" font-size="16" font-weight="700" fill="#142D50" text-anchor="start" dominant-baseline="hanging">Canvas Bag</text>
+<text x="46" y="165" font-family="Segoe UI,Arial,sans-serif" font-size="13" font-weight="400" fill="#586D87" text-anchor="start" dominant-baseline="hanging">Blue  ×  2</text>
+<rect x="45" y="185" width="164" height="19" rx="5" fill="#FFF3D9"/>
+<text x="127" y="188" font-family="Segoe UI,Arial,sans-serif" font-size="11.5" font-weight="700" fill="#865419" text-anchor="middle" dominant-baseline="hanging">Pending payment</text>
+<rect x="35" y="219" width="185" height="8" rx="4" fill="#FFFFFF"/>
+</svg>

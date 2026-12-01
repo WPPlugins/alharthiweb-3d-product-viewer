@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256" role="img" aria-label="Country code selector in a checkout phone field">
+ <rect width="256" height="256" rx="32" fill="#E8EEF8"/>
+ <rect x="12" y="12" width="232" height="232" rx="23" fill="#FFFFFF"/>
+ <g font-family="Arial, sans-serif">
+  <text x="26" y="43" font-size="21" font-weight="700" fill="#172A45">Checkout</text>
+  <rect x="26" y="55" width="94" height="26" rx="5" fill="#F7F9FC" stroke="#D4DBE5" stroke-width="2"/>
+  <rect x="132" y="55" width="98" height="26" rx="5" fill="#F7F9FC" stroke="#D4DBE5" stroke-width="2"/>
+  <path d="M36 68H77M142 68H181" stroke="#B4BFCD" stroke-width="4" stroke-linecap="round"/>
+  <text x="26" y="108" font-size="17" font-weight="700" fill="#172A45">Phone <tspan fill="#D74242">*</tspan></text>
+  <rect x="20" y="118" width="122" height="57" rx="9" fill="#EAF2FF" stroke="#2563EB" stroke-width="4"/>
+  <rect x="148" y="120" width="83" height="53" rx="7" fill="#FFFFFF" stroke="#B4BFCD" stroke-width="2"/>
+  <g transform="translate(29 136)">
+   <rect width="24" height="18" rx="1" fill="#FFFFFF"/>
+   <path d="M0 0H24V6H0Z" fill="#18212B"/>
+   <path d="M0 12H24V18H0Z" fill="#188747"/>
+   <path d="M0 0L12 9L0 18Z" fill="#E33643"/>
+   <path d="M4.4 6.5L5.1 8.1L6.9 8.3L5.6 9.5L5.9 11.3L4.4 10.4L2.8 11.3L3.2 9.5L1.8 8.3L3.7 8.1Z" fill="#FFFFFF"/>
+  </g>
+  <text x="59" y="153" font-size="21" font-weight="700" fill="#1749A0">+962</text>
+  <path d="M119 143L124 148L129 143" fill="none" stroke="#1749A0" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="156" y="151" font-size="12" fill="#34445A">791234567</text>
+  <rect x="26" y="194" width="204" height="33" rx="7" fill="#7550B8"/>
+  <text x="128" y="216" text-anchor="middle" font-size="15" font-weight="700" fill="#FFFFFF">Place order</text>
+ </g>
+</svg>

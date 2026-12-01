@@ -81,9 +81,14 @@ final class Admin {
 	public static function page() {
 		if ( ! current_user_can( 'manage_options' ) ) {
 			return; }
+        if ( More_Plugins::selected() ) {
+            More_Plugins::render();
+            return;
+        }
 		?>
 		<div class="wrap alh3d-admin" lang="en">
 			<header class="alh3d-header"><div><span class="alh3d-eyebrow"><?php esc_html_e( 'ALHARTHIWEB - 3D MODEL LIBRARY', 'alharthiweb-3d-product-viewer' ); ?></span><h1><?php esc_html_e( 'Make your product explorable.', 'alharthiweb-3d-product-viewer' ); ?></h1><p><?php esc_html_e( 'Choose a sample or upload GLB / GLTF. Preview, save, and copy your shortcode.', 'alharthiweb-3d-product-viewer' ); ?></p></div><span class="alh3d-edition"><?php echo 'pro' === ALH3D_EDITION ? esc_html__( 'Pro', 'alharthiweb-3d-product-viewer' ) : esc_html__( 'Free', 'alharthiweb-3d-product-viewer' ); ?></span></header>
+			<?php More_Plugins::link(); ?>
 			<?php do_action( 'alh3d_license_panel' ); ?>
 			<div class="alh3d-workbench">
 				<section class="alh3d-editor"><h2 id="alh3d-editor-title"><?php esc_html_e( 'New model', 'alharthiweb-3d-product-viewer' ); ?></h2>

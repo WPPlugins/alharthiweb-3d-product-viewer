@@ -5,7 +5,7 @@ Tags: 3d, glb, product viewer, shortcode, model viewer
 Requires at least: 6.6
 Tested up to: 7.1
 Requires PHP: 8.0
-Stable tag: 1.6.0
+Stable tag: 1.6.1
 License: GPL-3.0-only
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -57,6 +57,13 @@ Local policy adaptations: vendor/freemius/POLICY-PATCH.txt. No advertising track
 
 Annual Pro plans include all Pro features; only licensed site count differs. Support and access to updates released during the paid year are included. There is no promise or obligation to produce future updates. Saved content is retained when an entitlement changes. Refer to the purchase terms for the verified price and renewal amount.
 
+= Optional WordPress.org plugin directory =
+
+More Plugins displays the included official Alharthi Web artwork locally, without account setup, an icon activation step, or network requests. A site administrator can optionally enable directory sync in More Plugins > Directory sync and privacy. When enabled, opening the admin tab can retrieve public names, summaries and icon addresses from https://api.wordpress.org/plugins/info/1.2/ and cache the response. WordPress.org receives the publisher query and server IP, not your site URL, account details or customer data. When official remote artwork is loaded, the administrator browser uses only https://ps.w.org/ with no referrer. The image server receives the browser IP. See https://wordpress.org/about/privacy/. No analytics or remote code is loaded. Existing consent is honored; earlier metadata-only consent does not grant permission for remote images. Turning off directory sync clears its cached results and leaves the included official icons visible.
+
+WordPress.org directory API reference: https://developer.wordpress.org/reference/functions/plugins_api/
+WordPress.org privacy policy: https://wordpress.org/about/privacy/
+
 == Installation ==
 
 1. Install this ZIP through Plugins > Add New > Upload Plugin.
@@ -85,6 +92,10 @@ Deactivation leaves model records and files intact. With the plugin inactive, Wo
 No. Existing local GLB, simple local GLTF and bounded original-plugin ZIP references are resolved without deleting the originals. Unsafe external resources or unsupported files show a clear message instead. New GLTF imports are normalized to GLB locally; the original upload and model source remain with the owner. No external conversion service is used.
 
 == Changelog ==
+
+= 1.6.1 =
+* Add a More Plugins tab that shows the included official Alharthi Web icons immediately.
+* Keep optional WordPress.org discovery in the collapsed Directory sync and privacy section.
 
 = 1.6.0 =
 * Physically separate paid camera and product gallery modules from Free.

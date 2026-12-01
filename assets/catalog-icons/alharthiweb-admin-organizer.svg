@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
+<rect width="256" height="256" fill="#FFFFFF"/>
+<rect x="0" y="0" width="256" height="256" rx="38" fill="#E8EFFA"/>
+<rect x="12" y="12" width="232" height="232" rx="26" fill="#FFFFFF"/>
+<rect x="26" y="24" width="204" height="34" rx="7" fill="#142D50"/>
+<circle cx="44" cy="41" r="10" fill="#FFFFFF"/>
+<text x="44" y="31.5" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="700" fill="#142D50" text-anchor="middle" dominant-baseline="hanging">W</text>
+<text x="63" y="31" font-family="Segoe UI,Arial,sans-serif" font-size="17" font-weight="700" fill="#FFFFFF" text-anchor="start" dominant-baseline="hanging">WordPress</text>
+<rect x="26" y="68" width="204" height="31" rx="6" fill="#F1F5FB"/>
+<rect x="37" y="77" width="5" height="5" rx="1" fill="#586D87"/>
+<rect x="44" y="77" width="5" height="5" rx="1" fill="#586D87"/>
+<rect x="37" y="84" width="5" height="5" rx="1" fill="#586D87"/>
+<rect x="44" y="84" width="5" height="5" rx="1" fill="#586D87"/>
+<text x="63" y="75" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="700" fill="#142D50" text-anchor="start" dominant-baseline="hanging">Dashboard</text>
+<rect x="38" y="108" width="11" height="14" rx="1.5" fill="#586D87"/>
+<polyline points="41,112 46,112" fill="none" stroke="#FFFFFF" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="41,115 46,115" fill="none" stroke="#FFFFFF" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="63" y="106" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400" fill="#142D50" text-anchor="start" dominant-baseline="hanging">Posts</text>
+<rect x="38" y="136" width="11" height="14" rx="1.5" fill="#586D87"/>
+<polyline points="41,140 46,140" fill="none" stroke="#FFFFFF" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="41,143 46,143" fill="none" stroke="#FFFFFF" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="63" y="134" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="400" fill="#142D50" text-anchor="start" dominant-baseline="hanging">Pages</text>
+<rect x="26" y="165" width="204" height="66" rx="8" fill="#EDF3FF" stroke="#2860ED" stroke-width="2.5"/>
+<polygon points="37,175 45,175 48,179 54,179 54,188 37,188" fill="#2860ED"/>
+<text x="63" y="174" font-family="Segoe UI,Arial,sans-serif" font-size="15" font-weight="700" fill="#142D50" text-anchor="start" dominant-baseline="hanging">Site tools</text>
+<polyline points="209,178 214,183 219,178" fill="none" stroke="#2860ED" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="43,197 43,215 52,215" fill="none" stroke="#9BB5ED" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="43,199 52,199" fill="none" stroke="#9BB5ED" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="62" y="192" font-family="Segoe UI,Arial,sans-serif" font-size="12.5" font-weight="400" fill="#142D50" text-anchor="start" dominant-baseline="hanging">Plugins</text>
+<text x="62" y="209" font-family="Segoe UI,Arial,sans-serif" font-size="12.5" font-weight="400" fill="#142D50" text-anchor="start" dominant-baseline="hanging">Settings</text>
+</svg>

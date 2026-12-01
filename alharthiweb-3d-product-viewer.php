@@ -3,7 +3,7 @@
 /**
  * Plugin Name: Alharthiweb 3D Product Viewer
  * Description: Display interactive 3D models with image fallbacks, a reusable model library and on-demand loading.
- * Version: 1.6.0
+ * Version: 1.6.1
  * Requires at least: 6.6
  * Requires PHP: 8.0
  * Author: MOAYYED ALHARTHI
@@ -25,7 +25,7 @@ if ( defined( 'ALH3D_VERSION' ) ) {
     } );
     return;
 }
-define( 'ALH3D_VERSION', '1.6.0' );
+define( 'ALH3D_VERSION', '1.6.1' );
 define( 'ALH3D_FILE', __FILE__ );
 define( 'ALH3D_PATH', plugin_dir_path( __FILE__ ) );
 define( 'ALH3D_URL', plugin_dir_url( __FILE__ ) );
@@ -126,3 +126,8 @@ add_filter(
     10,
     2
 );
+
+if ( is_admin() ) {
+    require_once __DIR__ . '/includes/class-more-plugins.php';
+    \Alharthi\Viewer3D\More_Plugins::boot();
+}

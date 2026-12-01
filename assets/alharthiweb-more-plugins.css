@@ -1,0 +1,20 @@
+.alharthiweb-catalog{max-width:1120px}
+.alharthiweb-catalog .nav-tab-wrapper{margin-top:12px}
+.alharthiweb-catalog h2{font-size:23px;margin:25px 0 8px}
+.alharthiweb-catalog-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:20px 0}
+.alharthiweb-catalog-card{display:flex;gap:16px;align-items:flex-start;padding:22px;background:#fff;border:1px solid #c3c4c7;border-radius:6px;min-width:0;overflow-wrap:anywhere}
+.alharthiweb-catalog-card h3{margin:0 0 7px;font-size:16px;line-height:1.4}
+.alharthiweb-catalog-card p{margin:0 0 12px}
+.alharthiweb-catalog-icon{flex:none;display:flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:9px;font-size:24px;color:#135e96;background:#eaf4fd}
+.alharthiweb-catalog-icon.is-purple{color:#5c2dac;background:#f1e9fd}
+.alharthiweb-catalog-icon.is-green{color:#196343;background:#e6f6ef}
+.alharthiweb-catalog-icon.is-orange{color:#8c4507;background:#fff0e1}
+.alharthiweb-catalog-settings p{margin:5px 0}
+.alharthiweb-catalog-settings form{margin-top:10px}
+.alharthiweb-catalog .button{max-width:100%;white-space:normal}
+@media(max-width:850px){.alharthiweb-catalog-grid{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:440px){.alharthiweb-catalog-card{padding:14px;gap:10px}.alharthiweb-catalog-icon{width:38px;height:38px;font-size:20px}}
+
+.alharthiweb-catalog-art{position:relative;flex:none}
+.alharthiweb-catalog-official{position:absolute;inset:0;width:100%;height:100%;border-radius:9px;object-fit:contain;background:#fff;opacity:0;pointer-events:none}
+.alharthiweb-catalog-official.is-loaded{opacity:1}
