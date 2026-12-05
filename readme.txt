@@ -5,7 +5,7 @@ Tags: 3d, glb, product viewer, shortcode, model viewer
 Requires at least: 6.6
 Tested up to: 7.1
 Requires PHP: 8.0
-Stable tag: 1.6.1
+Stable tag: 1.6.2
 License: GPL-3.0-only
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
 
@@ -92,6 +92,10 @@ Deactivation leaves model records and files intact. With the plugin inactive, Wo
 No. Existing local GLB, simple local GLTF and bounded original-plugin ZIP references are resolved without deleting the originals. Unsafe external resources or unsupported files show a clear message instead. New GLTF imports are normalized to GLB locally; the original upload and model source remain with the owner. No external conversion service is used.
 
 == Changelog ==
+
+= 1.6.2 =
+* Add a clear, optional Upgrade to Pro button beside the Pro feature explanation and on the Plugins screen. Free remains available without an account; Pro installation stays manual.
+
 
 = 1.6.1 =
 * Add a More Plugins tab that shows the included official Alharthi Web icons immediately.

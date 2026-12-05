@@ -25,6 +25,7 @@ final class Commerce {
 
 	/** Bind the supported SDK account UI to the existing workflow. @return void */
 	public static function boot() {
+		add_filter( 'plugin_action_links_' . plugin_basename( ALH3D_FILE ), array( __CLASS__, 'upgrade_action_links' ), 100 );
 		$sdk = alh3d_fs();
 		$sdk->add_filter( 'deactivate_on_activation', '__return_false' );
 		add_action( 'alh3d_license_panel', array( __CLASS__, 'license_panel' ), 5 );
@@ -46,6 +47,9 @@ final class Commerce {
 		}
 		$sdk = alh3d_fs();
 		if ( ! $sdk->is_premium() ) {
+			echo '<section class="alh-commerce-card"><h2>' . esc_html__( 'More with Pro', 'alharthiweb-3d-product-viewer' ) . '</h2><p>' . esc_html__( 'Pro adds WooCommerce product gallery assignments and camera presets. Free keeps your model library, ready sample and shortcodes available without an account. Pro is a separate ZIP from your purchase email.', 'alharthiweb-3d-product-viewer' ) . '</p>';
+			self::upgrade_button();
+			echo '</section>';
 			return;
 		}
 		echo '<section class="alh-commerce-card"><strong>' . esc_html__( 'License & Account', 'alharthiweb-3d-product-viewer' ) . '</strong><p>';
@@ -98,5 +102,30 @@ final class Commerce {
 			return new \WP_Error( 'alh3d_free_wordpress_updates', __( 'The Free edition receives updates through WordPress.org. Install Pro manually using your purchase download.', 'alharthiweb-3d-product-viewer' ) );
 		}
 		return $response;
+	}
+	/** Verified hosted checkout for this product; opened only by an explicit click. @return string */
+	public static function upgrade_url() {
+		return 'https://checkout.freemius.com/product/43792/plan/77118/licenses/1/currency/usd/?billing_cycle=annual';
+	}
+
+	/** Render one contextual Free upgrade action without connecting an account. @return void */
+	public static function upgrade_button() {
+		if ( ! current_user_can( 'manage_options' ) || alh3d_fs()->is_premium() ) {
+			return;
+		}
+		echo '<p><a class="button button-primary alharthiweb-upgrade" href="' . esc_url( self::upgrade_url() ) . '" target="_blank" rel="noopener noreferrer">' . esc_html__( 'Upgrade to Pro', 'alharthiweb-3d-product-viewer' ) . '</a></p>';
+	}
+
+	/**
+	 * Keep one matching upgrade shortcut on this plugin's native Plugins row.
+	 *
+	 * @param array $links Existing action links.
+	 * @return array
+	 */
+	public static function upgrade_action_links( $links ) {
+		if ( current_user_can( 'manage_options' ) && ! alh3d_fs()->is_premium() ) {
+			$links['upgrade'] = '<a href="' . esc_url( self::upgrade_url() ) . '" target="_blank" rel="noopener noreferrer">' . esc_html__( 'Upgrade to Pro', 'alharthiweb-3d-product-viewer' ) . '</a>';
+		}
+		return $links;
 	}
 }
